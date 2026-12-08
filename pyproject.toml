@@ -1,0 +1,14 @@
+[build-system]
+requires = []
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fx-rfq-stream"
+version = "0.1.0"
+description = "Streaming FX trader chat RFQ entity parser with cross-chunk thousands-separator protection"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+fx-rfq-stream = "fx_rfq_stream.cli:main"

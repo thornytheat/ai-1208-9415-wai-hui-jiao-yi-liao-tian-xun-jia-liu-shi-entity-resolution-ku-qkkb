@@ -1,0 +1,2 @@
+# Python 3.11 standard library only.
+# Zero third-party dependencies are required for runtime, CLI, HTTP API, or tests.

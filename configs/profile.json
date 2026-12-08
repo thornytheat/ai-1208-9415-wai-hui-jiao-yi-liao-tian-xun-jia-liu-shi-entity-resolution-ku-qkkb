@@ -1,0 +1,60 @@
+{
+  "service_name": "fx-rfq-stream",
+  "intake": {
+    "max_buffer_bytes": 65536,
+    "max_chunk_bytes": 16384,
+    "high_watermark_ratio": 0.8
+  },
+  "fsm": {
+    "max_tokens_per_turn": 96,
+    "max_pending_chars": 4096,
+    "max_nesting_depth": 4
+  },
+  "quarantine": {
+    "max_records_per_desk": 512
+  },
+  "default_pair_specs": [
+    {
+      "pair": "EUR/USD",
+      "min_notional": "10000",
+      "max_notional": "50000000",
+      "allowed_tenors": ["ON", "TN", "SN", "TOM", "SPOT", "1W", "2W", "1M", "3M", "6M", "1Y"],
+      "halted": false
+    },
+    {
+      "pair": "USD/CNH",
+      "min_notional": "50000",
+      "max_notional": "30000000",
+      "allowed_tenors": ["TOM", "SPOT", "1W", "1M", "3M", "6M", "1Y"],
+      "halted": false
+    },
+    {
+      "pair": "GBP/JPY",
+      "min_notional": "10000",
+      "max_notional": "25000000",
+      "allowed_tenors": ["SPOT", "1W", "1M", "3M", "6M"],
+      "halted": false
+    },
+    {
+      "pair": "USD/JPY",
+      "min_notional": "10000",
+      "max_notional": "50000000",
+      "allowed_tenors": ["ON", "TN", "SPOT", "1W", "1M", "3M", "6M", "1Y"],
+      "halted": false
+    },
+    {
+      "pair": "AUD/USD",
+      "min_notional": "10000",
+      "max_notional": "20000000",
+      "allowed_tenors": ["SPOT", "1W", "1M", "3M"],
+      "halted": false
+    },
+    {
+      "pair": "EUR/GBP",
+      "min_notional": "10000",
+      "max_notional": "25000000",
+      "allowed_tenors": ["SPOT", "1W", "1M", "3M"],
+      "halted": false
+    }
+  ]
+}

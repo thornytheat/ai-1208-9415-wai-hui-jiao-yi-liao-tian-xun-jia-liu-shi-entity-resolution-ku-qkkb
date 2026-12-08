@@ -1,0 +1,16 @@
+{
+  "desk_id": "ldn-g10-spot",
+  "desk_name": "London G10 Spot & Forward Desk",
+  "chat_lines": [
+    "[LDN-01] BUY EUR/USD 1,250,000.50 @ SPOT [ref=RFQ-1001] 客户欧元即期买盘",
+    "[LDN-02] SELL USD/CNH 5M @ 1M [ref=RFQ-1002] 美元离岸人民币一个月远期",
+    "[LDN-01] BID GBP/JPY £2.5 mio @ 3M [ref=RFQ-1003] 英镑日元三个月询价",
+    "[LDN-03] OFFER USD/JPY $3,750,000 @ SPOT [ref=RFQ-1004] NY cut hedge",
+    "[LDN-02] AMEND BUY EUR/USD 1,500,000.25 @ SPOT [ref=RFQ-1001] 调增欧元名义本金",
+    "[LDN-04] BID/OFFER EUR/USD 5M @ SPOT [ref=RFQ-BAD-1] two-way market check",
+    "[LDN-04] BUY EUR/USD 1,23,45 @ SPOT [ref=RFQ-BAD-2] broken comma group",
+    "[LDN-05] SELL USD/EUR 1,000,000 @ SPOT [ref=RFQ-BAD-3] inverted market pair",
+    "[LDN-01] BUY AUD/USD 750k @ 1W [ref=RFQ-1005] Sydney close rebalance"
+  ],
+  "adversarial_cuts": [1, 2, 3, 5, 7, 11]
+}

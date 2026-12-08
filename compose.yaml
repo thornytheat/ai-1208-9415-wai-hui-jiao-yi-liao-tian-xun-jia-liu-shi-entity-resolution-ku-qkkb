@@ -1,0 +1,21 @@
+services:
+  app:
+    build: .
+    ports:
+      - "18314:8000"
+    environment:
+      PYTHONPATH: /app/src
+      PYTHONUNBUFFERED: "1"
+      APP_DATA_DIR: /tmp/fx_rfq_stream_data
+    healthcheck:
+      test:
+        [
+          "CMD",
+          "python3",
+          "-c",
+          "import urllib.request; resp = urllib.request.urlopen('http://127.0.0.1:8000/healthz', timeout=3); assert resp.status == 200",
+        ]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+      start_period: 3s
